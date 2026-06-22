@@ -1,0 +1,6 @@
+{
+  "name": "English Teacher Growth 2026-2027",
+  "description": "Ứng dụng đồng hành giúp giáo viên tiểu học nâng cấp năng lực tiếng Anh từ trình độ A1 lên A2 và sẵn sàng tiếp cận B1.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
